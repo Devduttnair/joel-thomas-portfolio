@@ -25,7 +25,7 @@ p{margin:0 0 1rem}
 .skip-link{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:.6rem 1rem;z-index:100}
 .skip-link:focus{left:8px;top:8px;color:#fff}
 
-/* Scroll progress — thin gold bar under the top edge */
+/* Scroll progress: thin gold bar under the top edge */
 .scroll-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:60;background:linear-gradient(90deg,var(--gold),var(--gold-light),var(--teal));border-radius:0 3px 3px 0;pointer-events:none}
 
 /* Header / nav */
@@ -91,7 +91,7 @@ p{margin:0 0 1rem}
 .hero-facts div{margin:0}
 .hero-facts dt{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:#9fb4cf}
 .hero-facts dd{margin:.15rem 0 0;font-weight:700;color:#fff}
-/* Hero entrance — staggered, buttery */
+/* Hero entrance: staggered, buttery */
 @keyframes hero-in{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
 @keyframes hero-photo-in{from{opacity:0;transform:translateY(30px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
 .hero-copy>*{animation:hero-in .9s var(--ease-out) both}
@@ -216,7 +216,7 @@ a.contact-card:hover{border-color:var(--gold-light);background:rgba(255,255,255,
 .footer-links a:hover{color:var(--gold-light)}
 .footer-copy{margin:0}
 
-/* Reveal — buttery, staggered */
+/* Reveal: buttery, staggered */
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease-out),transform .9s var(--ease-out)}
 .reveal.visible{opacity:1;transform:none}
 /* JS-added reveals on list items keep the full fade+slide (their own
@@ -240,7 +240,7 @@ a.contact-card:hover{border-color:var(--gold-light);background:rgba(255,255,255,
 .glance-item:nth-child(4){transition-delay:.18s}
 .glance-item:nth-child(5){transition-delay:.24s}
 
-/* Section heading entrance — only when JS runs (html.js), so no-JS still shows everything */
+/* Section heading entrance: only when JS runs (html.js), so no-JS still shows everything */
 html.js .section .section-no,html.js .section h2,html.js .section .section-intro{opacity:0;transform:translateY(16px);transition:opacity .8s var(--ease-out),transform .8s var(--ease-out)}
 html.js .section.in-view .section-no{opacity:1;transform:none}
 html.js .section.in-view h2{opacity:1;transform:none;transition-delay:.08s}

@@ -1,4 +1,4 @@
-// Joel Thomas portfolio — nav toggle, scroll reveals, counters, language bars.
+// Joel Thomas portfolio: nav toggle, scroll reveals, counters, language bars.
 // Design/motion only: no content, links or facts are changed by this file.
 (function () {
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
