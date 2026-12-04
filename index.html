@@ -1,140 +1,213 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Joel Thomas | Accountant, UAE</title>
 <meta name="description" content="Joel Thomas is a results-oriented Accountant in the UAE with 5+ years of experience in financial accounting, accounts receivable, reconciliation, inventory, payroll and VAT compliance. Currently Branch Accountant at Bosco Group of Companies, UAE.">
 <meta name="author" content="Joel Thomas">
+<meta name="robots" content="index, follow">
 <meta property="og:title" content="Joel Thomas | Accountant, UAE">
-<meta property="og:description" content="Results-oriented Accountant with 5+ years of experience. Branch Accountant, Bosco Group of Companies, UAE. Tally Prime, Zoho Books, SAP FI/CO.">
+<meta property="og:description" content="Clarity in every number. Confidence in every decision. Results-oriented Accountant with 5+ years of experience. Branch Accountant, Bosco Group of Companies, UAE.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="joel-thomas.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a1f3d'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='bold' fill='%23c9a227' text-anchor='middle'%3EJT%3C/text%3E%3C/svg%3E">
+<meta property="og:url" content="https://joel-thomas-portfolio.vercel.app/">
+<meta property="og:image" content="https://joel-thomas-portfolio.vercel.app/joel-thomas.jpg">
+<meta property="og:image:alt" content="Portrait of Joel Thomas, Accountant based in the UAE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Joel Thomas | Accountant, UAE">
+<meta name="twitter:description" content="Results-oriented Accountant with 5+ years of experience. Branch Accountant, Bosco Group of Companies, UAE.">
+<meta name="twitter:image" content="https://joel-thomas-portfolio.vercel.app/joel-thomas.jpg">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b1220'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='bold' fill='%23c8a96b' text-anchor='middle'%3EJT%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="scroll-progress" aria-hidden="true"></div>
+<div class="loader" id="loader" aria-hidden="true"><span class="loader-mark">JT</span><span class="loader-bar"><span></span></span></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 <a class="skip-link" href="#about">Skip to content</a>
 
 <header class="site-header" id="top">
   <nav class="nav container" aria-label="Main navigation">
     <a class="brand" href="#top" aria-label="Joel Thomas, home">
       <span class="brand-mark" aria-hidden="true">JT</span>
-      <span class="brand-text"><strong>Joel Thomas</strong><span>Accountant · UAE</span></span>
+      <span class="brand-text"><strong>Joel Thomas</strong><span>Accountant, UAE</span></span>
     </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#expertise">Expertise</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" data-spy="about">About</a></li>
+      <li><a href="#expertise" data-spy="expertise">Expertise</a></li>
+      <li><a href="#experience" data-spy="experience">Experience</a></li>
+      <li><a href="#skills" data-spy="skills">Skills</a></li>
+      <li><a href="#education" data-spy="education">Education</a></li>
+      <li><a href="#contact" class="nav-cta" data-spy="contact">Contact</a></li>
     </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7"/></svg>
+      </button>
+      <a class="btn btn-small btn-gold nav-cv" href="Joel-Thomas-CV.pdf" download>Download CV</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
   </nav>
 </header>
 
 <main>
   <!-- HERO -->
-  <section class="hero">
-    <div class="hero-aurora" aria-hidden="true"></div>
+  <section class="hero" id="hero">
+    <div class="hero-grain" aria-hidden="true"></div>
+    <div class="hero-glow" aria-hidden="true"></div>
     <div class="container hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Open to accounting opportunities · UAE</p>
-        <h1>Joel Thomas</h1>
-        <p class="hero-role">Accountant</p>
-        <p class="hero-lead">Results-oriented accountant with <strong>5+ years</strong> of experience in financial accounting, bookkeeping, accounts receivable, reconciliation, inventory management, payroll coordination and financial reporting, currently supporting branch accounting operations in the UAE.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#contact">Contact Joel</a>
-          <a class="btn btn-outline" href="Joel-Thomas-CV.pdf" download>Download CV</a>
-          <a class="btn btn-ghost" href="https://www.linkedin.com/in/joel-thomas-9811b3215" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <p class="eyebrow hero-el"><span class="eyebrow-dot" aria-hidden="true"></span><span>Open to opportunities</span><span class="eyebrow-part"><i aria-hidden="true"></i>United Arab Emirates</span></p>
+        <h1 class="hero-title">
+          <span class="mask-line"><span>Clarity in</span></span>
+          <span class="mask-line"><span>every number.</span></span>
+          <span class="mask-line"><span>Confidence in</span></span>
+          <span class="mask-line"><span>every decision.</span></span>
+        </h1>
+        <p class="hero-sub hero-el">Joel Thomas, Accountant, Financial Accounting, Reporting, UAE</p>
+        <p class="hero-lead hero-el">Results-oriented accountant with 5+ years of experience across India and the UAE, currently Branch Accountant at Bosco Group of Companies, keeping the books accurate, the receivables moving and management informed.</p>
+        <div class="hero-actions hero-el">
+          <a class="btn btn-gold magnetic" href="#contact"><span>Contact Joel</span></a>
+          <a class="btn btn-outline magnetic" href="Joel-Thomas-CV.pdf" download><span>Download CV</span></a>
+          <a class="btn btn-text" href="https://www.linkedin.com/in/joel-thomas-9811b3215" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">&#8599;</span></a>
         </div>
-        <dl class="hero-facts">
-          <div><dt>Experience</dt><dd>5+ years</dd></div>
+        <dl class="hero-stats hero-el">
+          <div><dt>Accounting experience</dt><dd><span class="count" data-count="5">5</span>+ years</dd></div>
+          <div><dt>Markets worked in</dt><dd><span class="count" data-count="2">2</span>, UAE and India</dd></div>
           <div><dt>Current role</dt><dd>Branch Accountant</dd></div>
-          <div><dt>Location</dt><dd>UAE</dd></div>
         </dl>
       </div>
-      <div class="hero-photo-wrap">
-        <figure class="hero-photo">
+      <div class="hero-photo-wrap hero-el" id="heroPhotoWrap">
+        <div class="hero-photo-glow" aria-hidden="true"></div>
+        <figure class="hero-photo" id="heroPhoto">
           <img src="joel-thomas-cutout.png" alt="Portrait of Joel Thomas, Accountant based in the UAE" width="900" height="1200" fetchpriority="high">
-          <figcaption><strong>Bosco Group of Companies</strong><span>Branch Accountant · UAE · Since Aug 2023</span></figcaption>
+          <figcaption><strong>Bosco Group of Companies</strong><span>Branch Accountant, UAE, Since Aug 2023</span></figcaption>
         </figure>
-        <p class="hero-badge"><span aria-hidden="true">✓</span> UAE + India experience</p>
+        <span class="chip chip-tally" aria-hidden="true">Tally</span>
+        <span class="chip chip-zoho" aria-hidden="true">Zoho</span>
+        <span class="chip chip-sap" aria-hidden="true">SAP FI/CO</span>
+        <span class="chip chip-vat" aria-hidden="true">VAT</span>
       </div>
     </div>
-  </section>
-
-  <!-- AT A GLANCE -->
-  <section class="glance" aria-label="At a glance">
-    <div class="container glance-grid">
-      <div class="glance-item"><strong>5+ years</strong><span>Accounting experience</span></div>
-      <div class="glance-item"><strong>UAE + India</strong><span>Cross-border experience</span></div>
-      <div class="glance-item"><strong>AR / AP</strong><span>Receivables &amp; payables</span></div>
-      <div class="glance-item"><strong>VAT</strong><span>Compliance &amp; returns</span></div>
-      <div class="glance-item"><strong>SAP FI/CO</strong><span>Tally Prime · Zoho Books</span></div>
-    </div>
+    <a class="scroll-hint" href="#about" aria-label="Scroll to About section"><span></span></a>
   </section>
 
   <!-- ABOUT -->
-  <section class="section" id="about">
-    <div class="container narrow">
-      <p class="section-no">01. About</p>
-      <h2>An accountant who keeps the books clean, the cash visible, and management informed.</h2>
-      <p>Joel Thomas is a results-oriented Accountant with 5+ years of experience in financial accounting, bookkeeping, accounts receivable, account reconciliation, inventory management, payroll coordination and financial reporting.</p>
-      <p>He is currently working with Bosco Group of Companies in the UAE, supporting branch accounting operations, collections management, inventory control and management reporting. He is proficient in Tally Prime, Zoho Books, FocusX and Microsoft Excel.</p>
-      <div class="why-hire">
-        <h3>Why hire Joel</h3>
-        <ul>
-          <li><strong>Receivables under control</strong>: ageing reports, reconciliations and balance confirmations that keep collections moving.</li>
-          <li><strong>Accurate, audit-ready books</strong>: complete books of accounts, bank / debtor / creditor reconciliations and month-end closing.</li>
-          <li><strong>Inventory you can trust</strong>: stock verification and audits alongside day-to-day inventory accounting.</li>
-          <li><strong>Ready for UAE finance teams</strong>: VAT compliance, MIS reporting and payroll coordination, in Tally Prime, Zoho Books, FocusX and SAP FI/CO.</li>
-        </ul>
+  <section class="section section-light" id="about">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="section-no"><span>01</span> About</p>
+        <p class="section-kicker">Professional identity</p>
+      </div>
+      <h2 class="statement" id="statement" aria-label="An accountant who keeps the books clean, the cash visible, and management informed."><span class="w">An</span> <span class="w">accountant</span> <span class="w">who</span> <span class="w">keeps</span> <span class="w">the</span> <span class="w">books</span> <span class="w">clean,</span> <span class="w">the</span> <span class="w">cash</span> <span class="w">visible,</span> <span class="w">and</span> <span class="w">management</span> <span class="w">informed.</span></h2>
+      <div class="about-grid">
+        <div class="about-text" data-reveal>
+          <p>Joel Thomas is a results-oriented Accountant with 5+ years of experience in financial accounting, bookkeeping, accounts receivable, account reconciliation, inventory management, payroll coordination and financial reporting.</p>
+          <p>He is currently working with Bosco Group of Companies in the UAE, supporting branch accounting operations, collections management, inventory control and management reporting. He is proficient in Tally Prime, Zoho Books, FocusX and Microsoft Excel.</p>
+        </div>
+        <div class="about-why" data-reveal>
+          <h3>Why hire Joel</h3>
+          <ol class="why-list">
+            <li><span class="why-no" aria-hidden="true">01</span><div><strong>Receivables under control</strong><p>Ageing reports, reconciliations and balance confirmations that keep collections moving.</p></div></li>
+            <li><span class="why-no" aria-hidden="true">02</span><div><strong>Accurate, audit-ready books</strong><p>Complete books of accounts, bank, debtor and creditor reconciliations and month-end closing.</p></div></li>
+            <li><span class="why-no" aria-hidden="true">03</span><div><strong>Inventory you can trust</strong><p>Stock verification and audits alongside day-to-day inventory accounting.</p></div></li>
+            <li><span class="why-no" aria-hidden="true">04</span><div><strong>Ready for UAE finance teams</strong><p>VAT compliance, MIS reporting and payroll coordination, in Tally Prime, Zoho Books, FocusX and SAP FI/CO.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS -->
+  <section class="section section-dark metrics" id="highlights" aria-label="Professional highlights">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="section-no"><span>02</span> Highlights</p>
+        <p class="section-kicker">The record, in numbers</p>
+      </div>
+      <div class="metrics-grid">
+        <div class="metric" data-reveal><p class="metric-no"><span class="count" data-count="5">5</span>+</p><p class="metric-label">Years</p><p class="metric-desc">Accounting experience</p></div>
+        <div class="metric" data-reveal><p class="metric-no"><span class="count" data-count="2">2</span></p><p class="metric-label">Markets</p><p class="metric-desc">UAE and India</p></div>
+        <div class="metric" data-reveal><p class="metric-no"><span class="count" data-count="2023">2023</span></p><p class="metric-label">Joined</p><p class="metric-desc">Bosco Group of Companies</p></div>
+        <div class="metric" data-reveal><p class="metric-no"><span class="count" data-count="2020">2020</span></p><p class="metric-label">Began</p><p class="metric-desc">Professional accounting at AccountsIndia</p></div>
       </div>
     </div>
   </section>
 
   <!-- EXPERTISE -->
-  <section class="section section-alt" id="expertise">
+  <section class="section section-light" id="expertise">
     <div class="container">
-      <p class="section-no">02. Core expertise</p>
-      <h2>What Joel does best</h2>
-      <p class="section-intro">The core accounting work hiring managers look for, delivered across the UAE and India.</p>
-      <ul class="cards">
-        <li class="card reveal"><span class="card-icon" aria-hidden="true">◈</span><h3>Financial Reporting</h3><p>Financial statements, MIS reporting and management-ready reports for review and decision-making.</p></li>
-        <li class="card reveal"><span class="card-icon" aria-hidden="true">⇄</span><h3>Accounts Receivable &amp; Payable</h3><p>AR and AP management, credit control, ageing reports and collections follow-up.</p></li>
-        <li class="card reveal"><span class="card-icon" aria-hidden="true">✓</span><h3>Bank Reconciliation</h3><p>Bank, debtor and creditor reconciliations, with customer balance confirmations.</p></li>
-        <li class="card reveal"><span class="card-icon" aria-hidden="true">▦</span><h3>General Ledger &amp; Month-End</h3><p>General ledger management and disciplined month-end closing.</p></li>
-        <li class="card reveal"><span class="card-icon" aria-hidden="true">▣</span><h3>Inventory Accounting</h3><p>Inventory accounting, stock verification and stock audits.</p></li>
-        <li class="card reveal"><span class="card-icon" aria-hidden="true">◐</span><h3>Cash Flow &amp; VAT</h3><p>Cash flow monitoring, petty cash and bank deposits, and VAT compliance.</p></li>
+      <div class="section-head" data-reveal>
+        <p class="section-no"><span>03</span> Core expertise</p>
+        <p class="section-kicker">What Joel does best</p>
+      </div>
+      <h2 class="section-title" data-reveal>Deep in the work<br>that keeps a business honest.</h2>
+      <p class="section-intro" data-reveal>The core accounting work hiring managers look for, delivered across the UAE and India.</p>
+      <ul class="bento">
+        <li class="bento-card bento-wide" data-reveal data-tilt>
+          <span class="bento-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></span>
+          <div><h3>Financial Reporting</h3><p>Financial statements, MIS reporting and management-ready reports for review and decision-making.</p></div>
+          <span class="bento-no" aria-hidden="true">01</span>
+        </li>
+        <li class="bento-card" data-reveal data-tilt>
+          <span class="bento-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3l4 4-4 4"/><path d="M21 7H8M7 21l-4-4 4-4"/><path d="M3 17h13"/></svg></span>
+          <div><h3>Accounts Receivable and Payable</h3><p>AR and AP management, credit control, ageing reports and collections follow-up.</p></div>
+          <span class="bento-no" aria-hidden="true">02</span>
+        </li>
+        <li class="bento-card" data-reveal data-tilt>
+          <span class="bento-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+          <div><h3>Bank Reconciliation</h3><p>Bank, debtor and creditor reconciliations, with customer balance confirmations.</p></div>
+          <span class="bento-no" aria-hidden="true">03</span>
+        </li>
+        <li class="bento-card" data-reveal data-tilt>
+          <span class="bento-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 9h18M8 14h3M8 17h6"/></svg></span>
+          <div><h3>General Ledger and Month-End</h3><p>General ledger management and disciplined month-end closing.</p></div>
+          <span class="bento-no" aria-hidden="true">04</span>
+        </li>
+        <li class="bento-card" data-reveal data-tilt>
+          <span class="bento-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></span>
+          <div><h3>Inventory Accounting</h3><p>Inventory accounting, stock verification and stock audits.</p></div>
+          <span class="bento-no" aria-hidden="true">05</span>
+        </li>
+        <li class="bento-card bento-wide" data-reveal data-tilt>
+          <span class="bento-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+          <div><h3>Cash Flow and VAT Compliance</h3><p>Cash flow monitoring, petty cash and bank deposits, and VAT compliance.</p></div>
+          <span class="bento-no" aria-hidden="true">06</span>
+        </li>
       </ul>
-      <ul class="tag-list" aria-label="More core competencies">
+      <ul class="tag-list" aria-label="More core competencies" data-reveal>
         <li>Credit Control</li><li>Payroll Coordination</li><li>MIS Reporting</li><li>Stock Verification</li><li>SAP FI/CO</li><li>Microsoft Excel</li>
       </ul>
     </div>
   </section>
 
   <!-- EXPERIENCE -->
-  <section class="section" id="experience">
+  <section class="section section-dark" id="experience">
     <div class="container">
-      <p class="section-no">03. Experience</p>
-      <h2>Experience</h2>
-      <p class="section-intro">5+ years across the UAE and India, branch accounting today, multi-client accounting before that.</p>
+      <div class="section-head" data-reveal>
+        <p class="section-no"><span>04</span> Experience</p>
+        <p class="section-kicker">The career so far</p>
+      </div>
+      <h2 class="section-title" data-reveal>Five years, two markets,<br>one standard of accuracy.</h2>
+      <p class="section-intro" data-reveal>5+ years across the UAE and India, branch accounting today, multi-client accounting before that.</p>
 
-      <ol class="timeline">
-        <li class="timeline-item reveal">
-          <div class="timeline-marker" aria-hidden="true"></div>
+      <ol class="timeline" id="timeline">
+        <li class="timeline-item" data-reveal>
+          <span class="timeline-no" aria-hidden="true">01</span>
           <article class="exp-card">
             <div class="exp-head">
               <div>
                 <h3>Branch Accountant</h3>
-                <p class="exp-company"><a href="https://www.boscogrp.com/" target="_blank" rel="noopener">Bosco Group of Companies ↗</a> · UAE</p>
+                <p class="exp-company"><a href="https://www.boscogrp.com/" target="_blank" rel="noopener">Bosco Group of Companies <span aria-hidden="true">&#8599;</span></a> <span class="exp-loc">UAE</span></p>
               </div>
-              <p class="exp-date"><time datetime="2023-08-17">17 Aug 2023</time> – Present</p>
+              <p class="exp-date"><time datetime="2023-08-17">17 Aug 2023</time> to Present</p>
             </div>
             <p class="exp-desc">Premium distributors and traders of Aluminium Profiles, Glass, Accessories Hardware, Fittings and Machinery for Aluminum and Glass works.</p>
             <ul class="exp-duties">
@@ -146,19 +219,19 @@
               <li>Coordinate attendance records and support payroll processing.</li>
               <li>Conduct inventory verification and stock audits.</li>
             </ul>
-            <p class="exp-link">Company website: <a href="https://www.boscogrp.com/" target="_blank" rel="noopener">www.boscogrp.com ↗</a></p>
+            <p class="exp-link">Company website: <a href="https://www.boscogrp.com/" target="_blank" rel="noopener">www.boscogrp.com <span aria-hidden="true">&#8599;</span></a></p>
           </article>
         </li>
 
-        <li class="timeline-item reveal">
-          <div class="timeline-marker" aria-hidden="true"></div>
+        <li class="timeline-item" data-reveal>
+          <span class="timeline-no" aria-hidden="true">02</span>
           <article class="exp-card">
             <div class="exp-head">
               <div>
                 <h3>Accountant</h3>
-                <p class="exp-company"><a href="https://www.accountsindia.net/contract-work.html" target="_blank" rel="noopener">AccountsIndia ↗</a> · Kerala, India</p>
+                <p class="exp-company"><a href="https://www.accountsindia.net/contract-work.html" target="_blank" rel="noopener">AccountsIndia <span aria-hidden="true">&#8599;</span></a> <span class="exp-loc">Kerala, India</span></p>
               </div>
-              <p class="exp-date"><time datetime="2020-05-04">4 May 2020</time> – <time datetime="2023-07-10">10 Jul 2023</time></p>
+              <p class="exp-date"><time datetime="2020-05-04">4 May 2020</time> to <time datetime="2023-07-10">10 Jul 2023</time></p>
             </div>
             <p class="exp-desc">Firm of professional accountants offering accounting and bookkeeping services to small and medium sized businesses.</p>
             <ul class="exp-duties">
@@ -168,35 +241,49 @@
               <li>Conducted bank, debtor and creditor reconciliations.</li>
               <li>Supported management reporting and financial analysis.</li>
             </ul>
-            <p class="exp-link">Company website: <a href="https://www.accountsindia.net/contract-work.html" target="_blank" rel="noopener">www.accountsindia.net/contract-work.html ↗</a></p>
+            <p class="exp-link">Company website: <a href="https://www.accountsindia.net/contract-work.html" target="_blank" rel="noopener">www.accountsindia.net/contract-work.html <span aria-hidden="true">&#8599;</span></a></p>
           </article>
         </li>
       </ol>
     </div>
   </section>
 
-  <!-- SKILLS & TOOLS -->
-  <section class="section section-alt" id="skills">
+  <!-- SKILLS -->
+  <section class="section section-light" id="skills">
     <div class="container">
-      <p class="section-no">04. Skills &amp; tools</p>
-      <h2>Skills &amp; tools</h2>
+      <div class="section-head" data-reveal>
+        <p class="section-no"><span>05</span> Skills and tools</p>
+        <p class="section-kicker">The working toolkit</p>
+      </div>
+      <h2 class="section-title" data-reveal>Software he works in<br>every single day.</h2>
+    </div>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track"><span>Tally Prime</span><span>Zoho Books</span><span>FocusX</span><span>SAP FI/CO</span><span>Microsoft Excel</span><span>Word</span><span>PowerPoint</span><span>Tally Prime</span><span>Zoho Books</span><span>FocusX</span><span>SAP FI/CO</span><span>Microsoft Excel</span><span>Word</span><span>PowerPoint</span></div>
+    </div>
+    <div class="marquee marquee-reverse" aria-hidden="true">
+      <div class="marquee-track"><span>Financial Statements</span><span>Budget Forecasting</span><span>Account Reconciliation</span><span>Expense Control</span><span>Management Reporting</span><span>Time Management</span><span>Communication</span><span>Team Collaboration</span><span>Financial Statements</span><span>Budget Forecasting</span><span>Account Reconciliation</span><span>Expense Control</span><span>Management Reporting</span><span>Time Management</span><span>Communication</span><span>Team Collaboration</span></div>
+    </div>
+    <div class="container">
       <div class="skills-grid">
-        <div class="reveal">
-          <h3>Tools</h3>
-          <ul class="tag-list tag-list--large">
-            <li>Tally Prime</li><li>Zoho Books</li><li>FocusX</li><li>SAP FI/CO</li><li>Microsoft Excel</li><li>Word</li><li>PowerPoint</li>
+        <div class="skill-group" data-reveal>
+          <p class="skill-group-no" aria-hidden="true">A</p>
+          <h3>Accounting Software</h3>
+          <ul class="skill-tiles">
+            <li>Tally Prime</li><li>Zoho Books</li><li>FocusX</li><li>SAP FI/CO</li>
           </ul>
         </div>
-        <div class="reveal">
-          <h3>Professional skills</h3>
-          <ul class="check-list">
-            <li>Strong written and oral communication</li>
-            <li>Control of expenses</li>
-            <li>Expertise in Microsoft Office Excel</li>
-            <li>Preparation of financial statements</li>
-            <li>Budget forecasting expertise</li>
-            <li>Account reconciliation processes</li>
-            <li>Time management and team player</li>
+        <div class="skill-group" data-reveal>
+          <p class="skill-group-no" aria-hidden="true">B</p>
+          <h3>Productivity</h3>
+          <ul class="skill-tiles">
+            <li>Microsoft Excel</li><li>Microsoft Word</li><li>Microsoft PowerPoint</li>
+          </ul>
+        </div>
+        <div class="skill-group" data-reveal>
+          <p class="skill-group-no" aria-hidden="true">C</p>
+          <h3>Professional Capabilities</h3>
+          <ul class="skill-tiles">
+            <li>Financial Statements</li><li>Budget Forecasting</li><li>Account Reconciliation</li><li>Expense Control</li><li>Management Reporting</li><li>Time Management</li><li>Communication</li><li>Team Collaboration</li>
           </ul>
         </div>
       </div>
@@ -204,78 +291,102 @@
   </section>
 
   <!-- EDUCATION -->
-  <section class="section" id="education">
+  <section class="section section-dark" id="education">
     <div class="container">
-      <p class="section-no">05. Education &amp; certifications</p>
-      <h2>Education &amp; certifications</h2>
-      <div class="edu-grid">
-        <article class="edu-card reveal">
-          <p class="edu-label">Education</p>
-          <h3>Bachelor of Commerce</h3>
-          <p>Mahatma Gandhi University</p>
+      <div class="section-head" data-reveal>
+        <p class="section-no"><span>06</span> Education and certifications</p>
+        <p class="section-kicker">Qualified, and still learning</p>
+      </div>
+      <h2 class="section-title" data-reveal>The qualifications<br>behind the work.</h2>
+      <div class="edu-list">
+        <article class="edu-row" data-reveal>
+          <span class="edu-no" aria-hidden="true">01</span>
+          <div><p class="edu-label">Education</p><h3>Bachelor of Commerce</h3><p>Mahatma Gandhi University</p></div>
         </article>
-        <article class="edu-card reveal">
-          <p class="edu-label">Certification</p>
-          <h3>Professional Diploma in Computerized Financial Accounting</h3>
-          <p>Computerized financial accounting</p>
+        <article class="edu-row" data-reveal>
+          <span class="edu-no" aria-hidden="true">02</span>
+          <div><p class="edu-label">Certification</p><h3>Professional Diploma in Computerized Financial Accounting</h3><p>Computerized financial accounting</p></div>
         </article>
-        <article class="edu-card reveal">
-          <p class="edu-label">Certification</p>
-          <h3>SAP Finance &amp; Controlling (FI-CO) Power User Course</h3>
-          <p>SAP FI/CO power user</p>
+        <article class="edu-row" data-reveal>
+          <span class="edu-no" aria-hidden="true">03</span>
+          <div><p class="edu-label">Certification</p><h3>SAP Finance and Controlling (FI-CO) Power User Course</h3><p>SAP FI/CO power user</p></div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- LANGUAGES -->
-  <section class="section section-alt" id="languages">
-    <div class="container narrow">
-      <p class="section-no">06. Languages</p>
-      <h2>Languages</h2>
-      <ul class="lang-list">
-        <li><div class="lang-head"><strong>Malayalam</strong><span>Native</span></div><div class="lang-bar" role="img" aria-label="Malayalam: native"><span style="width:100%"></span></div></li>
-        <li><div class="lang-head"><strong>English</strong><span>Advanced</span></div><div class="lang-bar" role="img" aria-label="English: advanced"><span style="width:85%"></span></div></li>
-        <li><div class="lang-head"><strong>Tamil</strong><span>Beginner</span></div><div class="lang-bar" role="img" aria-label="Tamil: beginner"><span style="width:30%"></span></div></li>
-        <li><div class="lang-head"><strong>Hindi</strong><span>Beginner</span></div><div class="lang-bar" role="img" aria-label="Hindi: beginner"><span style="width:30%"></span></div></li>
-        <li><div class="lang-head"><strong>Kannada</strong><span>Beginner</span></div><div class="lang-bar" role="img" aria-label="Kannada: beginner"><span style="width:30%"></span></div></li>
-      </ul>
-      <p class="note">UAE Driving License: Light Vehicle category.</p>
+  <!-- INTERNATIONAL PROFILE -->
+  <section class="section section-light" id="international">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="section-no"><span>07</span> International profile</p>
+        <p class="section-kicker">Two countries, one career</p>
+      </div>
+      <div class="intl-grid">
+        <div data-reveal>
+          <h2 class="section-title">Working across India<br>and the UAE.</h2>
+          <p class="section-intro">Joel began his accounting career in Kerala, India, and now works in the United Arab Emirates as Branch Accountant at Bosco Group of Companies.</p>
+          <ul class="intl-facts">
+            <li><strong>Current status</strong><span>Employed in the UAE, Employment Visa, Indian</span></li>
+            <li><strong>Driving licence</strong><span>UAE Driving License, Light Vehicle category</span></li>
+            <li><strong>Based in</strong><span>United Arab Emirates</span></li>
+          </ul>
+        </div>
+        <div data-reveal>
+          <h3 class="lang-title">Languages</h3>
+          <ul class="lang-list">
+            <li><div class="lang-head"><strong>Malayalam</strong><span class="lang-level">Native</span></div><div class="lang-dots" role="img" aria-label="Malayalam: native"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></li>
+            <li><div class="lang-head"><strong>English</strong><span class="lang-level">Advanced</span></div><div class="lang-dots" role="img" aria-label="English: advanced"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></li>
+            <li><div class="lang-head"><strong>Tamil</strong><span class="lang-level">Beginner</span></div><div class="lang-dots" role="img" aria-label="Tamil: beginner"><i class="on"></i><i></i><i></i><i></i><i></i></div></li>
+            <li><div class="lang-head"><strong>Hindi</strong><span class="lang-level">Beginner</span></div><div class="lang-dots" role="img" aria-label="Hindi: beginner"><i class="on"></i><i></i><i></i><i></i><i></i></div></li>
+            <li><div class="lang-head"><strong>Kannada</strong><span class="lang-level">Beginner</span></div><div class="lang-dots" role="img" aria-label="Kannada: beginner"><i class="on"></i><i></i><i></i><i></i><i></i></div></li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- CONTACT -->
-  <section class="section contact-section" id="contact">
+  <section class="section section-dark contact-section" id="contact">
     <div class="container">
-      <p class="section-no">07. Contact</p>
-      <h2>Let’s talk about your next accounting hire.</h2>
-      <p class="section-intro">Joel is open to accounting opportunities in the UAE. HRs and hiring managers can reach him directly. No agency needed.</p>
+      <div class="section-head" data-reveal>
+        <p class="section-no"><span>08</span> Contact</p>
+        <p class="section-kicker">Open to opportunities</p>
+      </div>
+      <h2 class="contact-title" data-reveal>Let&rsquo;s make the numbers work for your business.</h2>
+      <p class="section-intro contact-intro" data-reveal>Joel is open to accounting opportunities in the UAE. Connect directly to discuss professional opportunities.</p>
+      <p class="contact-email" data-reveal><a href="mailto:joel2celebrate@gmail.com" data-cursor="grow">joel2celebrate@gmail.com</a></p>
       <div class="contact-grid">
-        <a class="contact-card" href="tel:+971568046638"><span class="contact-label">Phone / WhatsApp</span><strong>+971 568046638</strong><span>Tap to call</span></a>
-        <a class="contact-card" href="mailto:joel2celebrate@gmail.com"><span class="contact-label">Email</span><strong>joel2celebrate@gmail.com</strong><span>Tap to email</span></a>
-        <a class="contact-card" href="https://www.linkedin.com/in/joel-thomas-9811b3215" target="_blank" rel="noopener"><span class="contact-label">LinkedIn</span><strong>Joel Thomas</strong><span>View profile ↗</span></a>
-        <div class="contact-card"><span class="contact-label">Location</span><strong>United Arab Emirates</strong><span>Employment Visa · Indian</span></div>
+        <a class="contact-card magnetic" href="tel:+971568046638" data-reveal><span class="contact-label">Phone</span><strong>+971 568046638</strong><span>Tap to call</span></a>
+        <a class="contact-card magnetic" href="https://wa.me/971568046638" target="_blank" rel="noopener" data-reveal><span class="contact-label">WhatsApp</span><strong>+971 568046638</strong><span>Chat on WhatsApp</span></a>
+        <a class="contact-card magnetic" href="https://www.linkedin.com/in/joel-thomas-9811b3215" target="_blank" rel="noopener" data-reveal><span class="contact-label">LinkedIn</span><strong>Joel Thomas</strong><span>View profile <span aria-hidden="true">&#8599;</span></span></a>
+        <a class="contact-card magnetic" href="Joel-Thomas-CV.pdf" download data-reveal><span class="contact-label">Curriculum Vitae</span><strong>Download CV</strong><span>PDF, original document</span></a>
       </div>
-      <div class="hero-actions contact-actions">
-        <a class="btn btn-primary" href="mailto:joel2celebrate@gmail.com">Email Joel</a>
-        <a class="btn btn-outline btn-outline--light" href="Joel-Thomas-CV.pdf" download>Download CV (PDF)</a>
-      </div>
+      <p class="contact-loc" data-reveal>United Arab Emirates <span aria-hidden="true">&middot;</span> Employment Visa <span aria-hidden="true">&middot;</span> Indian</p>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
   <div class="container footer-grid">
-    <p><strong>Joel Thomas</strong>, Accountant · UAE<br><span>5+ years · Financial accounting · AR/AP · VAT · SAP FI/CO</span></p>
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">JT</span>
+      <p><strong>Joel Thomas</strong><span>Accountant, UAE</span></p>
+    </div>
     <p class="footer-links">
-      <a href="https://www.linkedin.com/in/joel-thomas-9811b3215" target="_blank" rel="noopener">LinkedIn</a> ·
-      <a href="mailto:joel2celebrate@gmail.com">Email</a> ·
+      <a href="https://www.linkedin.com/in/joel-thomas-9811b3215" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:joel2celebrate@gmail.com">Email</a>
+      <a href="https://wa.me/971568046638" target="_blank" rel="noopener">WhatsApp</a>
       <a href="Joel-Thomas-CV.pdf" download>Download CV</a>
     </p>
-    <p class="footer-copy">© 2026 Joel Thomas. All rights reserved.</p>
+    <p class="footer-copy">&copy; 2026 Joel Thomas. All rights reserved.</p>
   </div>
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top">Top <span aria-hidden="true">&#8593;</span></button>
 </footer>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
