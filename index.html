@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -17,15 +17,15 @@
 <meta name="twitter:title" content="Joel Thomas | Accountant, UAE">
 <meta name="twitter:description" content="Results-oriented Accountant with 5+ years of experience. Branch Accountant, Bosco Group of Companies, UAE.">
 <meta name="twitter:image" content="https://joel-thomas-portfolio.vercel.app/joel-thomas.jpg">
-<meta name="theme-color" content="#0b1220">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b1220'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='bold' fill='%23c8a96b' text-anchor='middle'%3EJT%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0e1512">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231e4d3a'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='bold' fill='%23faf8f3' text-anchor='middle'%3EJT%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="loader" id="loader" aria-hidden="true"><span class="loader-mark">JT</span><span class="loader-bar"><span></span></span></div>
+<div class="loader" id="loader" aria-hidden="true"><span class="loader-mark">JT</span><span class="loader-bar"><span></span></span><span class="loader-text">Joel Thomas · Portfolio</span></div>
 <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
 <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
 <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
@@ -46,10 +46,7 @@
       <li><a href="#contact" class="nav-cta" data-spy="contact">Contact</a></li>
     </ul>
     <div class="nav-actions">
-      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7"/></svg>
-      </button>
-      <a class="btn btn-small btn-gold nav-cv" href="Joel-Thomas-CV.pdf" download>Download CV</a>
+      <a class="btn btn-small btn-green nav-cv" href="Joel-Thomas-CV.pdf" download>Download CV</a>
       <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
         <span></span><span></span>
       </button>
@@ -61,46 +58,63 @@
   <!-- HERO -->
   <section class="hero" id="hero">
     <div class="hero-grain" aria-hidden="true"></div>
-    <div class="hero-glow" aria-hidden="true"></div>
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        <p class="eyebrow hero-el"><span class="eyebrow-dot" aria-hidden="true"></span><span>Open to opportunities</span><span class="eyebrow-part"><i aria-hidden="true"></i>United Arab Emirates</span></p>
-        <h1 class="hero-title">
-          <span class="mask-line"><span>Clarity in</span></span>
-          <span class="mask-line"><span>every number.</span></span>
-          <span class="mask-line"><span>Confidence in</span></span>
-          <span class="mask-line"><span>every decision.</span></span>
-        </h1>
-        <p class="hero-sub hero-el">Joel Thomas, Accountant, Financial Accounting, Reporting, UAE</p>
-        <p class="hero-lead hero-el">Results-oriented accountant with 5+ years of experience across India and the UAE, currently Branch Accountant at Bosco Group of Companies, keeping the books accurate, the receivables moving and management informed.</p>
-        <div class="hero-actions hero-el">
-          <a class="btn btn-gold magnetic" href="#contact"><span>Contact Joel</span></a>
-          <a class="btn btn-outline magnetic" href="Joel-Thomas-CV.pdf" download><span>Download CV</span></a>
-          <a class="btn btn-text" href="https://www.linkedin.com/in/joel-thomas-9811b3215" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">&#8599;</span></a>
+    <div class="container">
+      <dl class="ledger-strip hero-el">
+        <div><dt>Name</dt><dd>Joel Thomas</dd></div>
+        <div><dt>Role</dt><dd>Accountant</dd></div>
+        <div><dt>Base</dt><dd>United Arab Emirates</dd></div>
+        <div><dt>Status</dt><dd><span class="status-dot" aria-hidden="true"></span>Open to opportunities</dd></div>
+      </dl>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hero-el"><span class="eyebrow-dot" aria-hidden="true"></span><span>Open to opportunities</span><span class="eyebrow-part"><i aria-hidden="true"></i>United Arab Emirates</span></p>
+          <h1 class="hero-title">
+            <span class="mask-line"><span>Clarity in</span></span>
+            <span class="mask-line"><span><em>every number.</em></span></span>
+            <span class="mask-line"><span>Confidence in</span></span>
+            <span class="mask-line"><span><em>every decision.</em></span></span>
+          </h1>
+          <p class="hero-sub hero-el">Joel Thomas · Accountant · Financial Accounting · Reporting · UAE</p>
+          <p class="hero-lead hero-el">Results-oriented accountant with 5+ years of experience across India and the UAE, currently Branch Accountant at Bosco Group of Companies, keeping the books accurate, the receivables moving and management informed.</p>
+          <div class="hero-actions hero-el">
+            <a class="btn btn-green magnetic" href="#contact"><span>Contact Joel</span></a>
+            <a class="btn btn-outline magnetic" href="Joel-Thomas-CV.pdf" download><span>Download CV</span></a>
+            <a class="btn btn-text" href="https://www.linkedin.com/in/joel-thomas-9811b3215" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">&#8599;</span></a>
+          </div>
+          <dl class="hero-stats hero-el">
+            <div><dt>Accounting experience</dt><dd><span class="count" data-count="5">5</span>+ years</dd></div>
+            <div><dt>Markets worked in</dt><dd><span class="count" data-count="2">2</span>, UAE and India</dd></div>
+            <div><dt>Current role</dt><dd>Branch Accountant</dd></div>
+          </dl>
         </div>
-        <dl class="hero-stats hero-el">
-          <div><dt>Accounting experience</dt><dd><span class="count" data-count="5">5</span>+ years</dd></div>
-          <div><dt>Markets worked in</dt><dd><span class="count" data-count="2">2</span>, UAE and India</dd></div>
-          <div><dt>Current role</dt><dd>Branch Accountant</dd></div>
-        </dl>
-      </div>
-      <div class="hero-photo-wrap hero-el" id="heroPhotoWrap">
-        <div class="hero-photo-glow" aria-hidden="true"></div>
-        <figure class="hero-photo" id="heroPhoto">
-          <img src="joel-thomas-cutout.png" alt="Portrait of Joel Thomas, Accountant based in the UAE" width="900" height="1200" fetchpriority="high">
-          <figcaption><strong>Bosco Group of Companies</strong><span>Branch Accountant, UAE, Since Aug 2023</span></figcaption>
-        </figure>
-        <span class="chip chip-tally" aria-hidden="true">Tally</span>
-        <span class="chip chip-zoho" aria-hidden="true">Zoho</span>
-        <span class="chip chip-sap" aria-hidden="true">SAP FI/CO</span>
-        <span class="chip chip-vat" aria-hidden="true">VAT</span>
+        <div class="hero-photo-wrap hero-el" id="heroPhotoWrap">
+          <figure class="hero-photo" id="heroPhoto">
+            <img src="joel-thomas.jpg" alt="Portrait of Joel Thomas, Accountant based in the UAE" width="1086" height="1448" fetchpriority="high">
+            <figcaption><strong>Joel Thomas</strong><span>Branch Accountant, Bosco Group of Companies, UAE</span></figcaption>
+          </figure>
+          <span class="photo-stamp" aria-hidden="true">Est. 2020 · Accounting</span>
+          <ul class="photo-tools" aria-label="Software Joel works in">
+            <li>Tally Prime</li>
+            <li>Zoho Books</li>
+            <li>FocusX</li>
+            <li>SAP FI/CO</li>
+          </ul>
+        </div>
       </div>
     </div>
     <a class="scroll-hint" href="#about" aria-label="Scroll to About section"><span></span></a>
   </section>
 
+  <!-- LEDGER TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>5+ Years Accounting</span><i></i><span>2 Markets: UAE and India</span><i></i><span>Tally Prime</span><i></i><span>Zoho Books</span><i></i><span>FocusX</span><i></i><span>SAP FI/CO</span><i></i><span>VAT Compliance</span><i></i><span>Debits = Credits</span><i></i><span>Est. 2020</span><i></i>
+      <span>5+ Years Accounting</span><i></i><span>2 Markets: UAE and India</span><i></i><span>Tally Prime</span><i></i><span>Zoho Books</span><i></i><span>FocusX</span><i></i><span>SAP FI/CO</span><i></i><span>VAT Compliance</span><i></i><span>Debits = Credits</span><i></i><span>Est. 2020</span><i></i>
+    </div>
+  </div>
+
   <!-- ABOUT -->
-  <section class="section section-light" id="about">
+  <section class="section" id="about">
     <div class="container">
       <div class="section-head" data-reveal>
         <p class="section-no"><span>01</span> About</p>
@@ -142,7 +156,7 @@
   </section>
 
   <!-- EXPERTISE -->
-  <section class="section section-light" id="expertise">
+  <section class="section" id="expertise">
     <div class="container">
       <div class="section-head" data-reveal>
         <p class="section-no"><span>03</span> Core expertise</p>
@@ -189,7 +203,7 @@
   </section>
 
   <!-- EXPERIENCE -->
-  <section class="section section-dark" id="experience">
+  <section class="section section-paper2" id="experience">
     <div class="container">
       <div class="section-head" data-reveal>
         <p class="section-no"><span>04</span> Experience</p>
@@ -249,7 +263,7 @@
   </section>
 
   <!-- SKILLS -->
-  <section class="section section-light" id="skills">
+  <section class="section" id="skills">
     <div class="container">
       <div class="section-head" data-reveal>
         <p class="section-no"><span>05</span> Skills and tools</p>
@@ -291,7 +305,7 @@
   </section>
 
   <!-- EDUCATION -->
-  <section class="section section-dark" id="education">
+  <section class="section section-paper2" id="education">
     <div class="container">
       <div class="section-head" data-reveal>
         <p class="section-no"><span>06</span> Education and certifications</p>
@@ -316,7 +330,7 @@
   </section>
 
   <!-- INTERNATIONAL PROFILE -->
-  <section class="section section-light" id="international">
+  <section class="section" id="international">
     <div class="container">
       <div class="section-head" data-reveal>
         <p class="section-no"><span>07</span> International profile</p>

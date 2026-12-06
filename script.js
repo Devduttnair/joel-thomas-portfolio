@@ -1,4 +1,4 @@
-// Joel Thomas portfolio: nav, theme, loader, reveals, counters, cursor, parallax.
+// Joel Thomas portfolio ("The Ledger"): nav, loader, reveals, counters, cursor, parallax.
 // Design and motion only. No content, links or facts are changed by this file.
 (function () {
   'use strict';
@@ -24,28 +24,6 @@
   }
   window.addEventListener('load', function () { setTimeout(finishLoad, 350); });
   setTimeout(finishLoad, 1400);
-
-  // Theme toggle: dark default, light on request, remembered locally.
-  var themeToggle = document.getElementById('themeToggle');
-  try {
-    var saved = window.localStorage.getItem('jt-theme');
-    if (saved === 'light' || saved === 'dark') docEl.setAttribute('data-theme', saved);
-  } catch (e) { /* storage unavailable, keep default */ }
-  function syncThemeBtn() {
-    if (!themeToggle) return;
-    var light = docEl.getAttribute('data-theme') === 'light';
-    themeToggle.setAttribute('aria-pressed', light ? 'true' : 'false');
-    themeToggle.setAttribute('aria-label', light ? 'Switch to dark theme' : 'Switch to light theme');
-  }
-  if (themeToggle) {
-    themeToggle.addEventListener('click', function () {
-      var next = docEl.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-      docEl.setAttribute('data-theme', next);
-      try { window.localStorage.setItem('jt-theme', next); } catch (e) { /* ignore */ }
-      syncThemeBtn();
-    });
-    syncThemeBtn();
-  }
 
   // Mobile nav toggle.
   var toggle = document.getElementById('navToggle');
@@ -177,7 +155,7 @@
     var words = statement.querySelectorAll('.w');
     if (hasST && !reduceMotion) {
       window.gsap.to(words, {
-        color: '#172235', stagger: 0.08, ease: 'none',
+        color: '#191817', stagger: 0.08, ease: 'none',
         scrollTrigger: { trigger: statement, start: 'top 78%', end: 'bottom 45%', scrub: true }
       });
     } else if ('IntersectionObserver' in window && !reduceMotion) {
@@ -194,7 +172,7 @@
     }
   }
 
-  // Experience timeline: gold line draws as you scroll.
+  // Experience timeline: green line draws as you scroll.
   var timeline = document.getElementById('timeline');
   if (timeline) {
     var line = document.createElement('div');
@@ -236,21 +214,18 @@
     }
   }
 
-  // Hero parallax: photo drifts with the pointer, glow drifts opposite.
+  // Hero parallax: portrait drifts with the pointer.
   var hero = document.getElementById('hero');
   var heroPhoto = document.getElementById('heroPhoto');
-  var heroGlow = document.querySelector('.hero-glow');
   if (hero && heroPhoto && !reduceMotion && finePointer) {
     hero.addEventListener('pointermove', function (e) {
       var r = hero.getBoundingClientRect();
       var nx = (e.clientX - r.left) / r.width - 0.5;
       var ny = (e.clientY - r.top) / r.height - 0.5;
-      heroPhoto.style.transform = 'translate(' + (nx * 10) + 'px,' + (ny * 7) + 'px)';
-      if (heroGlow) heroGlow.style.transform = 'translate(' + (nx * -18) + 'px,' + (ny * -12) + 'px)';
+      heroPhoto.style.transform = 'translate(' + (nx * 8) + 'px,' + (ny * 6) + 'px)';
     });
     hero.addEventListener('pointerleave', function () {
       heroPhoto.style.transform = '';
-      if (heroGlow) heroGlow.style.transform = '';
     });
   }
 
