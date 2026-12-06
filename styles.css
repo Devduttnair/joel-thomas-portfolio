@@ -207,8 +207,13 @@ body.has-cursor .cursor-dot, body.has-cursor .cursor-ring {
 .hero-stats dd { font-family: var(--mono); font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
 .hero-stats dd .count { font-size: 22px; }
 
-/* Hero portrait: framed studio headshot */
-.hero-photo-wrap { position: relative; }
+/* Hero portrait: framed studio headshot.
+   NOTE: the img carries width/height attributes, which map to a
+   presentational hint of height:1448px. Without an author height:auto
+   the hint wins over aspect-ratio and the photo renders at natural
+   height, cropped by object-fit:cover into a giant face close-up.
+   height:auto lets aspect-ratio size the box to a true 3:4. */
+.hero-photo-wrap { position: relative; max-width: 460px; width: 100%; justify-self: end; }
 .hero-photo {
   position: relative; border: 1px solid var(--ink); border-radius: 999px 999px 12px 12px;
   overflow: hidden; background: #fff; box-shadow: var(--shadow);
@@ -217,20 +222,13 @@ body.has-cursor .cursor-dot, body.has-cursor .cursor-ring {
   content: ""; position: absolute; inset: 10px; border: 1px solid var(--line);
   border-radius: 999px 999px 6px 6px; pointer-events: none;
 }
-.hero-photo img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 8%; }
+.hero-photo img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; object-position: center top; }
 .hero-photo figcaption {
   position: relative; background: var(--ink); color: var(--on-dark);
   padding: 14px 18px; display: flex; flex-direction: column; gap: 1px;
 }
 .hero-photo figcaption strong { font-family: var(--serif); font-size: 17px; font-weight: 600; }
 .hero-photo figcaption span { font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--on-dark-mute); }
-.photo-stamp {
-  position: absolute; left: -14px; bottom: 118px; z-index: 2;
-  transform: rotate(-6deg);
-  background: var(--paper); border: 1.5px solid var(--green); color: var(--green);
-  font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase;
-  padding: 8px 12px; border-radius: 3px; box-shadow: 0 8px 20px rgba(25, 24, 23, 0.16);
-}
 .photo-tools {
   list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px;
 }
@@ -571,7 +569,7 @@ html.js [data-reveal].in:nth-of-type(3) { transition-delay: 0.16s; }
   .nav-toggle.open span:first-child { transform: translateY(4px) rotate(45deg); }
   .nav-toggle.open span:last-child { transform: translateY(-4px) rotate(-45deg); }
   .hero-grid { grid-template-columns: 1fr; }
-  .hero-photo-wrap { max-width: 480px; margin: 8px auto 0; width: 100%; }
+  .hero-photo-wrap { max-width: 340px; margin: 8px auto 0; width: 100%; justify-self: center; }
   .bento { grid-template-columns: 1fr 1fr; }
   .bento-wide { grid-column: span 2; }
   .skills-grid { grid-template-columns: 1fr; }
@@ -593,7 +591,6 @@ html.js [data-reveal].in:nth-of-type(3) { transition-delay: 0.16s; }
   .ledger-strip > div:nth-child(n+3) { border-top: 1px solid var(--line); }
   .hero-stats { grid-template-columns: 1fr 1fr; }
   .hero-stats > div:nth-child(3) { grid-column: span 2; padding-left: 0; border-left: none; border-top: 1px solid var(--line); padding-top: 14px; margin-top: 14px; }
-  .photo-stamp { left: 8px; bottom: 104px; font-size: 10px; padding: 7px 10px; }
   .statement { margin-bottom: 40px; }
   .section-head { margin-bottom: 32px; }
   .section-intro { margin-bottom: 32px; }
